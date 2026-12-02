@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Application Form</title>
+</head>
+<body>
+
+    <h1>Application Form</h1>
+
+    <form>
+        <label>Full Name:</label>
+        <input type="text" name="name" required>
+        <br><br>
+
+        <label>Email:</label>
+        <input type="email" name="email" required>
+        <br><br>
+
+        <label>Phone Number:</label>
+        <input type="tel" name="phone">
+        <br><br>
+
+        <label>Course:</label>
+        <select name="course">
+            <option value="CSE">CSE</option>
+            <option value="CSIT">CSIT</option>
+            <option value="ECE">ECE</option>
+            <option value="EEE">EEE</option>
+        </select>
+        <br><br>
+
+        <label>Reason for Applying:</label>
+        <br>
+        <textarea name="reason" rows="4" cols="30"></textarea>
+        <br><br>
+
+        <input type="submit" value="Submit Application">
+        <input type="reset" value="Clear">
+
+    </form>
+
+</body>
+</html>
